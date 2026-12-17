@@ -6,10 +6,10 @@
 
 **Type your mouse sensitivity as a number, and bring your aim over from CS2, Valorant, Marvel Rivals and more.**
 
-<a href="https://github.com/VagueDustin/wot-exact-sensitivity/releases/download/v1.0.0/vaguedustin.exactsensitivity_1.0.0.wotmod"><img src="art/badges/download-wotmod.svg" alt="Download the .wotmod file"></a>
+<a href="https://github.com/VagueDustin/wot-exact-sensitivity/releases/download/v1.0.1/vaguedustin.exactsensitivity_1.0.1.wotmod"><img src="art/badges/download-wotmod.svg" alt="Download the .wotmod file"></a>
 <a href="https://github.com/VagueDustin/wot-exact-sensitivity/releases"><img src="art/badges/releases.svg" alt="All release files"></a>
 
-Version 1.0.0 · World of Tanks 2.4.2.1 · one small file · free
+Version 1.0.1 · World of Tanks 2.4.2.2 · one small file · free
 
 </div>
 
@@ -54,19 +54,19 @@ I measured Marvel Rivals 1.0 against Arcade Aim 0.1222, and a full turn takes th
 
 - The CS2 box is for Arcade Aim. Sniper Aim slows down as you zoom in, so set that one to taste.
 - One small file. It replaces no game files and never goes online.
-- Tested on 2.4.2.1 (NA).
+- Tested on 2.4.2.2 (NA).
 
 <img src="art/4-own-settings.png" alt="Still the game's own settings: the number boxes beside the Mouse sliders, with Apply, Cancel and Default working as always, in the garage and in battle." width="100%">
 
 ## Install
 
 1. Close the game.
-2. Download [`vaguedustin.exactsensitivity_1.0.0.wotmod`](https://github.com/VagueDustin/wot-exact-sensitivity/releases/download/v1.0.0/vaguedustin.exactsensitivity_1.0.0.wotmod) and put it in `mods\2.4.2.1\` inside your World of Tanks folder (the one with `WorldOfTanks.exe`).
+2. Download [`vaguedustin.exactsensitivity_1.0.1.wotmod`](https://github.com/VagueDustin/wot-exact-sensitivity/releases/download/v1.0.1/vaguedustin.exactsensitivity_1.0.1.wotmod) and put it in `mods\2.4.2.2\` inside your World of Tanks folder (the one with `WorldOfTanks.exe`).
 3. Start the game and open Settings > Controls. The number boxes are beside the mouse sensitivity sliders.
 
 Using Aslain's Mod Manager? Its clean install empties the mods folder on every update. Also copy the file into `Aslain_custom_mods\mods\version\` in your game folder (the folder is really named `version`) and the manager puts it back each time.
 
-To uninstall, delete `vaguedustin.exactsensitivity_1.0.0.wotmod`. Your sensitivity stays as you set it.
+To uninstall, delete `vaguedustin.exactsensitivity_1.0.1.wotmod`. Your sensitivity stays as you set it.
 
 ---
 
